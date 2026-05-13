@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Đình Khải | Cybersecurity Portfolio</title>
+    <meta name="description" content="Cybersecurity student specializing in SOC Operations, DFIR, VAPT, and AWS Security. Portfolio of Nguyễn Đình Khải.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>NDK<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certs" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-terminal">
+                <div class="terminal-bar">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                    <span class="terminal-title">khai@cybersec:~</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">whoami</span></p>
+                    <h1 class="hero-name" id="typed-name"></h1>
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat role.txt</span></p>
+                    <p class="hero-title" id="typed-role"></p>
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat objective.txt</span></p>
+                    <p class="hero-desc">Cybersecurity student with hands-on experience in <span class="highlight">SOC operations</span>, <span class="highlight">DFIR</span>, <span class="highlight">Linux hardening</span>, and <span class="highlight">AWS security automation</span>.</p>
+                    <p class="terminal-line cursor-blink"><span class="prompt">$</span> <span class="cursor">_</span></p>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary"><i class="fas fa-shield-halved"></i> View Projects</a>
+                <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label">CTF Awards</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-user-secret"></i></span> About Me</h2>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Education</h3>
+                    <div class="education-item">
+                        <h4>FPT University</h4>
+                        <p class="edu-date">2023 – Present</p>
+                        <p>Cybersecurity Major</p>
+                    </div>
+                    <div class="education-item">
+                        <h4>Quang Trung High School for the Gifted</h4>
+                        <p class="edu-date">2020 – 2023</p>
+                        <p>Binh Phuoc Province</p>
+                        <p class="achievement"><i class="fas fa-trophy"></i> National Informatics Olympiad of Vietnam</p>
+                    </div>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-flag"></i></div>
+                    <h3>Activities</h3>
+                    <div class="education-item">
+                        <h4>FPT Information Assurance Club (FIA)</h4>
+                        <p class="edu-date">2023 – Present | Member</p>
+                        <ul class="about-list">
+                            <li>CTF write-ups, mini security projects, and research on emerging attack & defense techniques</li>
+                            <li>Organizing training sessions, CTF events, and security challenges</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-medal"></i></div>
+                    <h3>Awards</h3>
+                    <div class="awards-list">
+                        <div class="award-item">
+                            <span class="award-year">2026</span>
+                            <span class="award-name">Bootcamp - First Cloud AI Journey AWS</span>
+                        </div>
+                        <div class="award-item">
+                            <span class="award-year">2026</span>
+                            <span class="award-name">Hack for a Change – UN SDG 15 Top 7th</span>
+                        </div>
+                        <div class="award-item">
+                            <span class="award-year">2025</span>
+                            <span class="award-name">Script CTF – 4th Place</span>
+                        </div>
+                        <div class="award-item">
+                            <span class="award-year">2023</span>
+                            <span class="award-name">VNISA ASEAN Student InfoSec – 3rd Prize (Jeopardy)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Gallery Section -->
+    <section class="section section-dark" id="achievements">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-trophy"></i></span> Achievements Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-card glass-card">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/vnisa-certificate.png" alt="VNISA ASEAN Student Contest 2023 - 3rd Prize" class="gallery-img">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>VNISA ASEAN Student Contest 2023</h3>
+                        <p>3rd Prize (Giải Ba) – Bảng 2 Jeopardy</p>
+                        <span class="gallery-badge"><i class="fas fa-medal"></i> National Competition</span>
+                    </div>
+                </div>
+                <div class="gallery-card glass-card">
+                    <div class="gallery-img-wrapper">
+                        <img src="images/ctftime-top7.png" alt="CTFtime - Hack for a Change 2026 Top 7" class="gallery-img">
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Hack for a Change 2026 – Top 7</h3>
+                        <p>UN SDG 15 • 1200 CTF Points • Rating 16.434</p>
+                        <a href="https://ctftime.org/team/391638" target="_blank" class="gallery-badge gallery-link"><i class="fas fa-external-link-alt"></i> CTFtime Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-terminal"></i></span> Skills Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card" data-category="security">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-shield-virus"></i></div>
+                        <h3>Security Operations</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Alert Triage</span>
+                        <span class="tag">SOC Operations</span>
+                        <span class="tag">Threat Hunting</span>
+                        <span class="tag">Phishing Analysis</span>
+                        <span class="tag">IOC Investigation</span>
+                        <span class="tag">SIEM Fundamentals</span>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-category="dfir">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <h3>DFIR & Malware Analysis</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Memory Forensics</span>
+                        <span class="tag">Volatility</span>
+                        <span class="tag">Static Analysis</span>
+                        <span class="tag">Dynamic Analysis</span>
+                        <span class="tag">Log Analysis</span>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                        <h3>Cloud, AI & AWS</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">AWS Lambda</span>
+                        <span class="tag">AWS Bedrock</span>
+                        <span class="tag">DynamoDB</span>
+                        <span class="tag">S3</span>
+                        <span class="tag">Cognito</span>
+                        <span class="tag">CloudWatch</span>
+                        <span class="tag">Serverless</span>
+                        <span class="tag">GraphQL API</span>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-category="network">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>Networking & Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">TCP/IP</span>
+                        <span class="tag">DNS</span>
+                        <span class="tag">Linux Hardening</span>
+                        <span class="tag">SSH Security</span>
+                        <span class="tag">Firewall (iptables/ufw)</span>
+                        <span class="tag">System Admin</span>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-category="programming">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3>Programming & Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Java OOP</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Wireshark</span>
+                        <span class="tag">Fail2Ban</span>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-category="soft">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Analytical Thinking</span>
+                        <span class="tag">Attention to Detail</span>
+                        <span class="tag">Technical Documentation</span>
+                        <span class="tag">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-rocket"></i></span> Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-badge">Leader</div>
+                    <div class="project-icon"><i class="fas fa-virus-slash"></i></div>
+                    <h3 class="project-name">AWS Serverless Malware Scanner</h3>
+                    <p class="project-desc">Event-driven security pipeline that automatically scans files uploaded to AWS S3 using the VirusTotal API with resilient Fail-Closed security logic.</p>
+                    <div class="project-highlights">
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> Fail-Closed security logic & exponential backoff retry</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> Hash Lookups optimization for performance & cost</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> CloudWatch Dashboards & SNS email alerts</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> Graceful handling for large files (>32MB)</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">AWS Lambda</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">S3</span>
+                        <span class="tech-tag">SNS</span>
+                        <span class="tech-tag">CloudWatch</span>
+                        <span class="tech-tag">VirusTotal API</span>
+                    </div>
+                    <a href="https://github.com/KhaiND1221/AWS_Malware_Scanner" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-badge team">Team Member</div>
+                    <div class="project-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="project-name">NutriTrack 2.0 – AI Nutrition Platform</h3>
+                    <p class="project-desc">AI-powered nutrition tracking platform built during First Cloud AI Journey Bootcamp 2026. Achieved highest project evaluation score in Phase 1.</p>
+                    <div class="project-highlights">
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> AWS Cognito & IAM authentication</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> Secure cloud deployment (serverless)</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> AI-related backend workflows</div>
+                        <div class="highlight-item"><i class="fas fa-check-circle"></i> Highest score Phase 1 Bootcamp 2026</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">AWS Amplify</span>
+                        <span class="tech-tag">Bedrock</span>
+                        <span class="tech-tag">DynamoDB</span>
+                        <span class="tech-tag">Cognito</span>
+                        <span class="tech-tag">GraphQL</span>
+                    </div>
+                    <a href="https://github.com/KhaiND1221/neurax-ai-web-app" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section section-dark" id="certs">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-certificate"></i></span> Certifications</h2>
+            <div class="certs-grid">
+                <div class="cert-card glass-card">
+                    <div class="cert-logo"><i class="fas fa-network-wired"></i></div>
+                    <h3>Cisco CyberOps Associate</h3>
+                    <span class="cert-year">2024</span>
+                    <div class="cert-bar"></div>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-logo"><i class="fas fa-skull-crossbones"></i></div>
+                    <h3>TryHackMe SOC Level 2</h3>
+                    <span class="cert-year">2025</span>
+                    <div class="cert-bar"></div>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-logo"><i class="fab fa-aws"></i></div>
+                    <h3>AWS Cloud Foundations</h3>
+                    <span class="cert-year">2025</span>
+                    <div class="cert-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title"><span class="title-icon"><i class="fas fa-paper-plane"></i></span> Get in Touch</h2>
+            <div class="contact-grid">
+                <a href="mailto:khdt123a@gmail.com" class="contact-card glass-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>khdt123a@gmail.com</p>
+                </a>
+                <a href="tel:0971609367" class="contact-card glass-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>0971609367</p>
+                </a>
+                <a href="https://github.com/KhaiND1221" target="_blank" class="contact-card glass-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>KhaiND1221</p>
+                </a>
+                <a href="https://ctftime.org/team/391638" target="_blank" class="contact-card glass-card">
+                    <i class="fas fa-flag-checkered"></i>
+                    <h3>CTFtime</h3>
+                    <p>Team 391638</p>
+                </a>
+                <div class="contact-card glass-card">
+                    <i class="fas fa-location-dot"></i>
+                    <h3>Location</h3>
+                    <p>Di An City, Binh Duong</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Nguyễn Đình Khải. Built with <i class="fas fa-shield-halved"></i> passion for cybersecurity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
