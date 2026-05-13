@@ -132,7 +132,7 @@ async function startTyping() {
     await new Promise(r => setTimeout(r, 500));
     await typeText(nameEl, 'Nguyễn Đình Khải', 80);
     await new Promise(r => setTimeout(r, 300));
-    await typeText(roleEl, 'SOC Analyst Intern | Cybersecurity Enthusiast', 40);
+    await typeText(roleEl, 'SOC Analyst Intern', 40);
 }
 startTyping();
 
